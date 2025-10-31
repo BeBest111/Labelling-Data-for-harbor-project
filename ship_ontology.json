@@ -1,0 +1,7 @@
+{
+  "cargo carrier": "cargo_carrier",
+  "container ship": "container_ship",
+  "fishing boat": "fishing_boat",
+  "ore carrier": "ore_carrier",
+  "passenger ship": "passenger_ship"
+}

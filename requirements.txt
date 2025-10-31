@@ -1,0 +1,9 @@
+autodistill
+# Popular base/target plugins — install only the ones you need
+autodistill-grounded-sam
+autodistill-yolov8
+# YOLOv8 for training
+ultralytics>=8.0.0
+# Optional helpers
+opencv-python
+supervision
